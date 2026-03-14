@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>驭浪·医新（心）2026 医药健康事业部战略沟通会 — 参会须知</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: #f0f2f7;
+      color: #1a1a2e;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #1a3a8f 0%, #0d5fc4 60%, #1a7ad4 100%);
+      color: #fff;
+      padding: 28px 20px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .header::before {
+      content: "";
+      position: absolute;
+      top: -40px; right: -60px;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+    }
+    .header::after {
+      content: "";
+      position: absolute;
+      bottom: -30px; left: -40px;
+      width: 140px; height: 140px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+    }
+    .header-tag {
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+    .header-title {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+    .header-subtitle {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.6;
+    }
+    .header-wave {
+      margin-top: 14px;
+      font-size: 28px;
+      letter-spacing: 4px;
+      opacity: 0.6;
+    }
+
+    /* Nav Tabs */
+    .nav-tabs {
+      background: linear-gradient(135deg, #1a3a8f 0%, #0d5fc4 100%);
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 0 4px 12px;
+      gap: 4px;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.8);
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .tab-btn.active {
+      background: #fff;
+      color: #1a3a8f;
+      font-weight: 600;
+    }
+    .tab-btn:hover:not(.active) {
+      background: rgba(255,255,255,0.25);
+    }
+
+    /* Content */
+    .content {
+      padding: 20px 16px 40px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Section title */
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a3a8f;
+      margin-bottom: 16px;
+    }
+    .section-title .icon-box {
+      width: 32px; height: 32px;
+      background: #1a3a8f;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 16px;
+    }
+
+    /* Card */
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 12px rgba(26,58,143,0.07);
+    }
+    .card-label {
+      font-size: 12px;
+      color: #999;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+    .card-value {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a2e;
+      line-height: 1.5;
+    }
+    .card-sub {
+      font-size: 14px;
+      color: #555;
+      margin-top: 4px;
+    }
+
+    /* Venue badge */
+    .venue-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eef3ff;
+      color: #1a3a8f;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    /* Alert highlight */
+    .alert-box {
+      background: #fff8f0;
+      border-left: 4px solid #ff6b00;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    .alert-box p {
+      font-size: 14px;
+      color: #cc4400;
+      line-height: 1.7;
+    }
+    .alert-box strong {
+      font-size: 16px;
+    }
+
+    /* Slogan */
+    .slogan-card {
+      background: linear-gradient(135deg, #1a3a8f, #0d5fc4);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 14px;
+      color: #fff;
+      text-align: center;
+    }
+    .slogan-card .slogan-text {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.8;
+      letter-spacing: 1px;
+    }
+    .slogan-card .slogan-sub {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      margin-top: 8px;
+    }
+
+    /* Agenda list */
+    .agenda-list {
+      list-style: none;
+      padding: 0;
+    }
+    .agenda-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f2f7;
+    }
+    .agenda-item:last-child { border-bottom: none; }
+    .agenda-emoji {
+      font-size: 24px;
+      width: 36px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .agenda-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      color: #bbb;
+      font-size: 12px;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-tag">参会须知</div>
+  <div class="header-title">驭浪·医新（心）<br/>2026 医药健康事业部战略沟通会</div>
+  <div class="header-subtitle">医心守初心，医新向未来</div>
+  <div class="header-wave">〰〰〰</div>
+</div>
+
+<!-- Nav Tabs -->
+<div class="nav-tabs">
+  <button class="tab-btn active" onclick="switchTab('core', this)">ℹ️ 核心信息</button>
+  <button class="tab-btn" onclick="switchTab('agenda', this)">📋 会议议程</button>
+</div>
+
+<!-- Content -->
+<div class="content">
+
+  <!-- 核心信息 -->
+  <div class="tab-panel active" id="tab-core">
+
+    <div class="section-title">
+      <div class="icon-box">ℹ️</div>
+      核心信息
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-text">医心守初心，医新向未来</div>
+      <div class="slogan-sub">踏浪而行，迈向新程 🌊</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">时间</div>
+      <div class="card-value">2026 年 3 月 29 日（周日）</div>
+      <div class="card-sub">09:30 – 22:00</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">地点</div>
+      <div class="card-value">上海临港锦江国际酒店</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">活动亮点</div>
+      <ul style="padding-left: 18px; line-height: 2; color: #333; font-size: 14px; margin-top: 6px;">
+        <li>管理分享 🎤</li>
+        <li>专题圆桌 🌟</li>
+        <li>荣誉盛典 🏅</li>
+        <li>管理面对面 🙋‍♂️</li>
+        <li>室内团建 ⛹️‍♂️</li>
+        <li>晚宴 🎸</li>
+      </ul>
+    </div>
+
+    <div class="alert-box">
+      <p>📣 感谢你一直以来对医药健康事业部的支持，我们期待你<strong>莅临现场</strong>，与我们一起踏浪而行，迈向新程！</p>
+    </div>
+
+  </div>
+
+  <!-- 会议议程 -->
+  <div class="tab-panel" id="tab-agenda">
+
+    <div class="section-title">
+      <div class="icon-box">📋</div>
+      会议议程
+    </div>
+
+    <div class="card">
+      <ul class="agenda-list">
+        <li class="agenda-item">
+          <div class="agenda-emoji">🎤</div>
+          <div>
+            <div class="agenda-name">管理分享</div>
+          </div>
+        </li>
+        <li class="agenda-item">
+          <div class="agenda-emoji">🌟</div>
+          <div>
+            <div class="agenda-name">专题圆桌</div>
+          </div>
+        </li>
+        <li class="agenda-item">
+          <div class="agenda-emoji">🏅</div>
+          <div>
+            <div class="agenda-name">荣誉盛典</div>
+          </div>
+        </li>
+        <li class="agenda-item">
+          <div class="agenda-emoji">🙋‍♂️</div>
+          <div>
+            <div class="agenda-name">管理面对面</div>
+          </div>
+        </li>
+        <li class="agenda-item">
+          <div class="agenda-emoji">⛹️‍♂️</div>
+          <div>
+            <div class="agenda-name">室内团建</div>
+          </div>
+        </li>
+        <li class="agenda-item">
+          <div class="agenda-emoji">🎸</div>
+          <div>
+            <div class="agenda-name">晚宴</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card" style="background:#eef3ff; border: none;">
+      <div style="font-size:13px; color:#1a3a8f; line-height:1.8;">
+        📌 详细时间安排待补充，敬请期待。
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="footer">驭浪·医新（心）2026 · 医药健康事业部</div>
+
+<script>
+  function switchTab(id, btn) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
